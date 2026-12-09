@@ -1,0 +1,16 @@
+
+# Visual Studio temporary files
+.vs/
+**/.vs/
+
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.cache
+
+# Visual Studio index files
+*.vsidx
